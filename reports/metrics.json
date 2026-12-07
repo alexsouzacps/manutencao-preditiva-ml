@@ -1,0 +1,110 @@
+{
+  "model": "hist_gradient_boosting",
+  "package_version": "0.1.0",
+  "trained_at": "2026-12-07T19:45:56+00:00",
+  "data": {
+    "rows": 10000,
+    "train_rows": 8000,
+    "test_rows": 2000,
+    "failure_rate": 0.0339
+  },
+  "cost_model": {
+    "missed_failure": 10.0,
+    "false_alarm": 1.0
+  },
+  "threshold": 0.31,
+  "test_metrics_at_threshold": {
+    "threshold": 0.31,
+    "pr_auc": 0.8978477766903925,
+    "roc_auc": 0.9746376811594203,
+    "precision": 0.8382352941176471,
+    "recall": 0.8382352941176471,
+    "f1": 0.8382352941176471,
+    "true_negatives": 1921,
+    "false_positives": 11,
+    "false_negatives": 11,
+    "true_positives": 57,
+    "cost": 121.0
+  },
+  "test_metrics_at_0_5": {
+    "threshold": 0.5,
+    "pr_auc": 0.8978477766903925,
+    "roc_auc": 0.9746376811594203,
+    "precision": 0.9047619047619048,
+    "recall": 0.8382352941176471,
+    "f1": 0.8702290076335878,
+    "true_negatives": 1926,
+    "false_positives": 6,
+    "false_negatives": 11,
+    "true_positives": 57,
+    "cost": 116.0
+  },
+  "test_recall_by_failure_mode": {
+    "twf": {
+      "failures": 10,
+      "detected": 1
+    },
+    "hdf": {
+      "failures": 29,
+      "detected": 29
+    },
+    "pwf": {
+      "failures": 13,
+      "detected": 13
+    },
+    "osf": {
+      "failures": 16,
+      "detected": 16
+    },
+    "rnf": {
+      "failures": 0,
+      "detected": 0
+    },
+    "no_mode_label": {
+      "failures": 2,
+      "detected": 0
+    }
+  },
+  "cv_comparison": [
+    {
+      "model": "hist_gradient_boosting",
+      "pr_auc_mean": 0.8944,
+      "pr_auc_std": 0.0184,
+      "roc_auc_mean": 0.9757,
+      "recall_at_0_5": 0.8228,
+      "fit_time_s": 1.8824
+    },
+    {
+      "model": "random_forest",
+      "pr_auc_mean": 0.8926,
+      "pr_auc_std": 0.0253,
+      "roc_auc_mean": 0.9768,
+      "recall_at_0_5": 0.8044,
+      "fit_time_s": 2.2892
+    },
+    {
+      "model": "mlp",
+      "pr_auc_mean": 0.7091,
+      "pr_auc_std": 0.0408,
+      "roc_auc_mean": 0.9601,
+      "recall_at_0_5": 0.4984,
+      "fit_time_s": 1.2016
+    },
+    {
+      "model": "logistic_regression",
+      "pr_auc_mean": 0.4586,
+      "pr_auc_std": 0.0417,
+      "roc_auc_mean": 0.9233,
+      "recall_at_0_5": 0.8415,
+      "fit_time_s": 0.0825
+    },
+    {
+      "model": "baseline",
+      "pr_auc_mean": 0.0339,
+      "pr_auc_std": 0.0003,
+      "roc_auc_mean": 0.5,
+      "recall_at_0_5": 0.0,
+      "fit_time_s": 0.0656
+    }
+  ]
+}

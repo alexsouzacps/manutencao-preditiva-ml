@@ -1,0 +1,5 @@
+model,pr_auc_raw_sensors,pr_auc_with_physics,gain
+logistic_regression,0.4409,0.4586,0.0177
+random_forest,0.7469,0.8926,0.1457
+hist_gradient_boosting,0.8003,0.8944,0.0941
+mlp,0.5389,0.7091,0.1702
